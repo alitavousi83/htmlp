@@ -53,6 +53,20 @@
 
             
         }
+        .top a{
+            color: rgb(4, 3, 0);
+            under
+        }
+        .top  a:hover{
+            color: rgb(215, 92, 30);
+        }
+
+        /* .top a:active{
+            color: aqua;
+        } */
+        /* .top a:visited{
+            color: blueviolet;
+        } */
         .header{
             grid-area: header;
             background-color: aqua;
