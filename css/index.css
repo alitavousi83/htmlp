@@ -1,0 +1,16 @@
+        body{
+            background-image: url("/pics/wall1.jpg"); 
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        header{
+            text-align: center;
+            border: 3.5px solid red;
+            background-color: aqua;
+            border-radius: 10px;
+
+        }
+
