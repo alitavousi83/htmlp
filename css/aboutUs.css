@@ -103,6 +103,9 @@
         .pic img{
             width: 100%;
         }
+                .pic table , th , td{
+            border: 10px solid black;
+        }
 
         .container div.content{
             grid-area: content;
