@@ -1,0 +1,188 @@
+        body{
+            background-image: url("/pics/wall1.jpg"); 
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        header{
+            text-align: center;
+            /* border: 3.5px solid rgb(30, 0, 255); */
+            background-color: rgb(225, 0, 255);
+            border-radius: 10px;
+            font-size: 30px;
+            padding: 10px;
+            
+
+        }
+
+        .container{
+            display: grid;
+            grid-template-areas: 
+            "top top"
+            "story story"
+            "content1 content1"
+            "menu content"
+            "content3 content3"
+            "footer footer" ;
+            grid-template-columns: 1fr 3fr;
+            gap: 10px;
+            /* padding: 5px; */
+            color: antiquewhite;
+            
+
+        }
+
+        .container div{
+            padding: 20px;
+        }
+
+        .container div.top{
+            grid-area: top;
+            text-align: center;
+            color: black;
+        }
+
+        .top{
+            display: grid;
+            grid-template-areas: 
+            "header header header header"
+            "homeM galleryM aboutUsM contactUsM";
+                        /* background-color: aqua; */
+
+            
+        }
+        .header{
+            grid-area: header;
+            background-color: aqua;
+            font-size: 35px;
+            border-radius: 20px;
+            border: 3px solid black;
+        }
+
+        .homeM{
+            grid-area: homeM;
+            background-color: rgb(14, 217, 82);
+                        border-radius: 50px;
+                                    border: 3px solid black;
+
+
+        }
+        .galleryM{
+            grid-area: galleryM;
+            background-color: rgb(14, 217, 82);
+             border-radius: 50px;
+                         border: 3px solid black;
+
+        }
+        .aboutUsM{
+            grid-area: aboutUsM;
+            background-color: rgb(14, 217, 82);
+             border-radius: 50px;
+                         border: 3px solid black;
+
+        }
+        .contactUsM{
+            grid-area: contactUsM;
+            background-color: rgb(14, 217, 82);
+             border-radius: 50px;
+                         border: 3px solid black;
+
+        }
+
+        .container div.story{
+            grid-area: story;
+            display: grid;
+            text-align: center;
+            /* background-color: aqua; */
+            color: black;
+            grid-template-columns: repeat(9, 80px);
+            justify-items: center;
+            margin: auto;
+            gap: 65px;
+            
+        }
+        .storyLine img{
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            box-shadow: 0px 0px 30px aqua;
+            border: 3px solid aqua;
+
+
+        }
+
+        .container div.picture{
+            grid-area: picture;
+            text-align: center;
+            /* background-color: aqua; */
+            color: rgb(177, 232, 241);
+        }
+
+        .gallery{
+            display: flex;
+            /* background-color: blueviolet; */
+            flex-direction: row;
+            flex-grow: 1;
+            /* border: 10px solid yellow; */
+
+        }
+
+        .flex-gallery{
+            /* background-color: burlywood; */
+            /* padding: 10px; */
+            text-align: center;
+            width: auto;
+            height: auto;
+
+        }
+        .flex-gallery img{
+            width: 100%;
+            height: 100%;
+        }
+        .container div.content1{
+            grid-area: content1;
+            text-align: center;
+            background-color: rgb(29, 159, 159);
+            color: black;
+            font-size: 25px;
+            padding: 0px;
+            border-radius: 20px;
+        }
+
+        .container div.menu{
+            grid-area: menu;
+            text-align: center;
+            background-color: rgb(48, 165, 134);
+            color: black;
+            border-radius: 50px;
+           font-size: 40px;
+        }
+
+        .container div.content{
+            grid-area: content;
+            text-align: center;
+            background-color: rgb(6, 136, 136);
+            color: black;
+            font-size: 25px;
+            padding: 0px;
+            border-radius: 20px;
+        }
+        .container div.content3{
+            grid-area: content3;
+            text-align: center;
+            background-color: rgb(4, 78, 78);
+            color: black;
+            font-size: 25px;
+            padding: 0px;
+            border-radius: 20px;
+        }
+
+        .container div.footer{
+            grid-area: footer;
+            text-align: center;
+            background-color: rgb(0, 0, 0);
+            color: rgb(200, 184, 184);
+        }
+
