@@ -1,10 +1,9 @@
-        body{
+body{
             background-image: url("/pics/wall1.jpg"); 
             background-size: cover;
             background-repeat: no-repeat;
             background-position: center;
-            background-attachment: fixed;
-        }
+            background-attachment: fixed;}
 
         header{
             text-align: center;
